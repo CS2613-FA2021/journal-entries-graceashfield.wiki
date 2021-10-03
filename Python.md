@@ -1,7 +1,8 @@
 ### Syntax and Semantics
+___
 This is obvious. You need to learn how to code in the language to use it. The basics are useful, but are there some handy aspects that are unique to the language? Or are there some aspects that can be too easily abused?
 
-### Data Structures and Libraries
+#### Data Structures and Libraries
 ___
 
 Python (Built-In) Data Types [1]
