@@ -1,22 +1,22 @@
 ### Syntax and Semantics
 This is obvious. You need to learn how to code in the language to use it. The basics are useful, but are there some handy aspects that are unique to the language? Or are there some aspects that can be too easily abused?
 
-### Data Structures and Libraries [1]
+### Data Structures and Libraries
 
-Python (Built-In) Data Types
+Python (Built-In) Data Types [1]
 * Text Type:	str
 * Numeric Types:	int, float, complex
-*Sequence Types:	list, tuple, range
-*Mapping Type:	dict
-*Set Types:	set, frozenset
-*Boolean Type:	bool
-*Binary Types:	bytes, bytearray, memoryview
+* Sequence Types:	list, tuple, range
+* Mapping Type:	dict
+* Set Types:	set, frozenset
+* Boolean Type:	bool
+* Binary Types:	bytes, bytearray, memoryview
 
 A common data structure in python that we explored in this assignment are dictionaries. Dictionaries are also often called maps, hashmaps, lookup tables, or associative arrays. They allow for the efficient lookup, insertion, and deletion of any object associated with a given key. Python also supports arrays, sets, stacks, queues, and more. [2]
 
 Python Libraries are a set of useful functions that eliminate the need for writing codes from scratch. There are over 137,000 python libraries present today. [3]
 
-[Reference 1] (https://www.w3schools.com/python/python_datatypes.asp)
+[Reference 1](https://www.w3schools.com/python/python_datatypes.asp)
 [Reference 2](https://realpython.com/python-data-structures/)
 [Reference 3](https://www.mygreatlearning.com/blog/open-source-python-libraries/#:~:text=Python%20Libraries%20are%20a%20set,data%20manipulation%20applications%20and%20more.)
 
