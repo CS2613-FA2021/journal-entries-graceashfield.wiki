@@ -1,11 +1,11 @@
 ### Syntax and Semantics
 This is obvious. You need to learn how to code in the language to use it. The basics are useful, but are there some handy aspects that are unique to the language? Or are there some aspects that can be too easily abused?
 
-### Data Structures and Libraries
+### Data Structures and Libraries [1]
 
 Python (Built-In) Data Types
-*Text Type:	str
-*Numeric Types:	int, float, complex
+* Text Type:	str
+* Numeric Types:	int, float, complex
 *Sequence Types:	list, tuple, range
 *Mapping Type:	dict
 *Set Types:	set, frozenset
