@@ -1,22 +1,35 @@
 ## Syntax and Semantics
 
-This is obvious. You need to learn how to code in the language to use it. The basics are useful, but are there some handy aspects that are unique to the language? Or are there some aspects that can be too easily abused?
+Naming Conventions [1]
 
+>All functions and variables are lower case, if the name is more than one word, each word should be separated by an underscore `my_name = 'Grace'`
+> Classes are named using camel case, the same as in Java `MyClass`
+
+Indentation [2] 
+
+> Python indentation is showing that the group of statements belongs to a particular block of code. A block is a combination of all these statements. Block can be regarded as the grouping of statements for a specific purpose. Python does not use braces like other languages such as Java and C
+
+
+[Reference 1](https://realpython.com/python-pep8/#naming-conventions)
+[Reference 2](https://www.geeksforgeeks.org/indentation-in-python/#:~:text=Python%20indentation%20is%20a%20way,statements%20for%20a%20specific%20purpose.)
 
 ## Data Structures and Libraries
 
 Python (Built-In) Data Types [1]
-* Text Type: `str`
-* Numeric Types: `int`, `float`, `complex`
-* Sequence Types: `list`, `tuple`, `range`
-* Mapping Type:	`dict`
-* Set Types: `set`, `frozenset`
-* Boolean Type:	`bool`
-* Binary Types:	`bytes`, `bytearray`, `memoryview`
+> * Text Type: `str`
+> * Numeric Types: `int`, `float`, `complex`
+> * Sequence Types: `list`, `tuple`, `range`
+> * Mapping Type:	`dict`
+> * Set Types: `set`, `frozenset`
+> * Boolean Type:	`bool`
+> * Binary Types:	`bytes`, `bytearray`, `memoryview`
 
-A common data structure in python that we explored in this assignment are dictionaries. Dictionaries are also often called maps, hashmaps, lookup tables, or associative arrays. They allow for the efficient lookup, insertion, and deletion of any object associated with a given key. Python also supports arrays, sets, stacks, queues, and more. [2]
+Data Structures
 
-Python Libraries are a set of useful functions that eliminate the need for writing codes from scratch. There are over 137,000 python libraries present today. [3]
+> A common data structure in python that we explored in this assignment are dictionaries. Dictionaries are also often called maps, hashmaps, lookup tables, or associative arrays. They allow for the efficient lookup, insertion, and deletion of any object associated with a given key. Python also supports arrays, sets, stacks, queues, and more. [2]
+
+Python Libraries  
+> A set of useful functions that eliminate the need for writing codes from scratch. There are over 137,000 python libraries present today. [3]
 
 [Reference 1](https://www.w3schools.com/python/python_datatypes.asp),
 [Reference 2](https://realpython.com/python-data-structures/),
