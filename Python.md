@@ -2,7 +2,8 @@
 
 Naming Conventions [1]
 
->All functions and variables are lower case, if the name is more than one word, each word should be separated by an underscore `my_name = 'Grace'`
+>All functions and variables are lower case, if the name is more than one word, each word should be separated by an underscore `my_name = 'Grace'` 
+
 > Classes are named using camel case, the same as in Java `MyClass`
 
 Indentation [2] 
