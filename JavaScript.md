@@ -6,36 +6,29 @@ References: [JavaScript & Node.js](https://www.geeksforgeeks.org/difference-betw
 
 ## Syntax and Semantics
 
-Variables
-JavaScript variables can be:
+Variables [1]
+> JavaScript variables can be: `Numbers`, `Strings`, `Objects`, `Arrays`, `Functions`
 
-Numbers
-Strings
-Objects
-Arrays
-Functions
+Functions [2]
+> A JavaScript function is a block of code designed to perform a particular task. JavaScript functions are defined with the function keyword. A JavaScript function is executed when "something" invokes it (calls it).
 
-A JavaScript function is a block of code designed to perform a particular task. JavaScript functions are defined with the function keyword. A JavaScript function is executed when "something" invokes it (calls it).
+Printing to the console [3]
+> We can print to the JavaScript console, by using the `console.log()` method. Using this option is similar to working with a programming language in your computer’s terminal environment.
 
-
-
-
-References: [Javascript](https://www.w3schools.com/whatis/whatis_js.asp)
-[Functions](https://www.w3schools.com/js/js_function_definition.asp)
+References: [Variables](https://www.w3schools.com/whatis/whatis_js.asp)[1], 
+[Functions](https://www.w3schools.com/js/js_function_definition.asp)[2],
+[Printing](https://www.digitalocean.com/community/tutorials/how-to-write-your-first-javascript-program)
 
 ## Data Structures and Libraries
 
-Here is what we’ll cover today:
+Data Structures [1]
+> Some JavaScript data structures include: `Array`, `Queues`, `Linked List`, `Trees`, `Graphs`, `Hashtable / map`
 
-What are data structures
-1. Array
-2. Queues
-3. Linked List
-4. Trees
-5. Graphs
-6. Hashtable / map
+Libraries [2]
+> These various libraries provide pre-written JavaScript code which makes common or complex tasks easy to do. Some benefits of libraries are: `Uniform interface for cross-browser compatible code`, `Higher levels of abstraction`, and `Frameworks`
 
-References: [JavaScript](https://www.educative.io/blog/javascript-data-structures)
+References: [Data Structures](https://www.educative.io/blog/javascript-data-structures)[1], 
+[Libraries](https://webplatform.github.io/docs/concepts/programming/javascript/libraries/)[2]
 
 ## Supported Paradigms
 ## Under the Hood
