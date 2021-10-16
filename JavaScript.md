@@ -1,6 +1,6 @@
 ## Introduction
 
-Javascript is a Scripting language, abbreviated as JS. Javascript is a high-level programming language. NodeJS is a cross-platform and opensource Javascript runtime environment that allows the javascript to be run on the server-side. Nodejs allows Javascript code to run outside the browser. Nodejs comes with a lot of modules and is mostly used in web development. [1]
+Javascript is a high-level programming language. Javascript runtime environment that allows the javascript to be run on the server-side. Nodejs allows Javascript code to run outside the browser. Nodejs comes with a lot of modules and is mostly used in web development. [1]
 
 References: [JavaScript & Node.js](https://www.geeksforgeeks.org/difference-between-node-js-and-javascript/) [1]
 
