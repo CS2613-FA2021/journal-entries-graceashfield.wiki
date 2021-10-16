@@ -31,5 +31,19 @@ References: [Data Structures](https://www.educative.io/blog/javascript-data-stru
 [Libraries](https://webplatform.github.io/docs/concepts/programming/javascript/libraries/)[2]
 
 ## Supported Paradigms
+Object Oriented Programming [1]
+> JavaScript supports programs written as a collection of classes and objects that can be used for communication. 
+
+Functional Programming [1]
+> Functional programming uses reusable and predictable functions, that will always return the same output no matter how many time the function is called, making it less prone to errors.
+
+Event Driven Programming [1]
+> Event-driven programming is a program in which the flow of a program is determined by events - user actions such as mouse clicks and key presses. Users wait for actions/input to continue in the program.
+
+Asynchronous Functions [2]
+> An asynchronous function is declared with the async keyword, and the await keyword is permitted within them. The async and await keywords enable asynchronous programming; when you await something that is async, it's not running on the main thread, meaning other things can occur at the same time.
+
+References: [Paradigms] (https://ageek.dev/js-paradigms) [1], [Async] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) [2]
+
 ## Under the Hood
 ## Compare and Contrast
