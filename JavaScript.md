@@ -43,7 +43,7 @@ Event Driven Programming [1]
 Asynchronous Functions [2]
 > An asynchronous function is declared with the async keyword, and the await keyword is permitted within them. The async and await keywords enable asynchronous programming; when you await something that is async, it's not running on the main thread, meaning other things can occur at the same time.
 
-References: [Paradigms] (https://ageek.dev/js-paradigms) [1], [Async] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) [2]
+References: [Paradigms](https://ageek.dev/js-paradigms) [1], [Async](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) [2]
 
 ## Under the Hood
 ## Compare and Contrast
