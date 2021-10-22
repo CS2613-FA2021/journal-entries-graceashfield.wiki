@@ -8,7 +8,7 @@ References: [JavaScript & Node.js](https://www.geeksforgeeks.org/difference-betw
 
 Variables [1]
 > JavaScript variables can be: `Numbers`, `Strings`, `Objects`, `Arrays`, `Functions`
-> To delcare variables, the keywords var, let, and const can be used. var declarations are globally scoped or function scoped while let and const are block-scoped.
+> To declare variables, the keywords var, let, and const can be used. var declarations are globally scoped or function scoped while let and const are block-scoped.
 
 Functions [2]
 > A JavaScript function is a block of code designed to perform a particular task. JavaScript functions are defined with the function keyword. A JavaScript function is executed when "something" invokes it (calls it).
@@ -17,9 +17,11 @@ Printing to the console [3]
 > We can print to the JavaScript console, by using the `console.log()` method. Using this option is similar to working with a programming language in your computer’s terminal environment.
 
 Equality Comparisons [4]
-> double equals `==` will perform a type conversion when comparing two things, and will handle NaN, -0, and +0, so NaN != NaN, and -0 == +0
-> triple equals `===` will do the same comparison as double equals, but without type conversion; if the types differ, false is returned.
-> Object.is does no type conversion and no special handling for NaN, -0, and +0 (giving it the same behaviour as === except on those special numeric values).
+>>Double equals `==` will perform a type conversion when comparing two things, and will handle NaN, -0, and +0, so NaN != NaN, and -0 == +0
+>
+>>Triple equals `===` will do the same comparison as double equals, but without type conversion; if the types differ, false is returned.
+>
+>>Object.is does no type conversion and no special handling for NaN, -0, and +0 (giving it the same behaviour as === except on those special numeric values).
 
 References: [Variables](https://www.w3schools.com/whatis/whatis_js.asp)[1], 
 [Functions](https://www.w3schools.com/js/js_function_definition.asp)[2],
@@ -38,13 +40,13 @@ References: [Data Structures](https://www.educative.io/blog/javascript-data-stru
 [Libraries](https://webplatform.github.io/docs/concepts/programming/javascript/libraries/)[2]
 
 ## Supported Paradigms
-Object Oriented Programming [1]
+Object-Oriented Programming [1]
 > JavaScript supports programs written as a collection of classes and objects that can be used for communication. 
 
 Functional Programming [1]
 > Functional programming uses reusable and predictable functions, that will always return the same output no matter how many time the function is called, making it less prone to errors.
 
-Event Driven Programming [1]
+Event-Driven Programming [1]
 > Event-driven programming is a program in which the flow of a program is determined by events - user actions such as mouse clicks and key presses. Users wait for actions/input to continue in the program.
 
 Asynchronous Functions [2]
@@ -53,4 +55,10 @@ Asynchronous Functions [2]
 References: [Paradigms](https://ageek.dev/js-paradigms) [1], [Async](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) [2]
 
 ## Under the Hood
+
+JavaScript Engines [1]
+> The JavaScript engine executes and compiles JavaScript from high-level code to machine-readable code. Every major browser has developed its own JS engine: Google's Chrome uses V8, Safari uses JavaScriptCore, and Firefox uses SpiderMonkey.
+
+References: [Engines](https://www.freecodecamp.org/news/javascript-under-the-hood-v8/)[1]
+
 ## Compare and Contrast
