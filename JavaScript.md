@@ -65,3 +65,6 @@ Just In Time Compilation [2]
 References: [Engines](https://www.freecodecamp.org/news/javascript-under-the-hood-v8/)[1]
 
 ## Compare and Contrast
+| JavaScript | Java |
+---------------------
+| Java is used in a wide range of places, including Android apps, credit card programming and in the creation of desktop applications and web enterprise applications | JavaScript is mainly used to make web pages more interactive |
