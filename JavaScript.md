@@ -16,9 +16,15 @@ Functions [2]
 Printing to the console [3]
 > We can print to the JavaScript console, by using the `console.log()` method. Using this option is similar to working with a programming language in your computer’s terminal environment.
 
+Equality Comparisons [4]
+> double equals `==` will perform a type conversion when comparing two things, and will handle NaN, -0, and +0, so NaN != NaN, and -0 == +0
+> triple equals `===` will do the same comparison as double equals, but without type conversion; if the types differ, false is returned.
+> Object.is does no type conversion and no special handling for NaN, -0, and +0 (giving it the same behaviour as === except on those special numeric values).
+
 References: [Variables](https://www.w3schools.com/whatis/whatis_js.asp)[1], 
 [Functions](https://www.w3schools.com/js/js_function_definition.asp)[2],
-[Printing](https://www.digitalocean.com/community/tutorials/how-to-write-your-first-javascript-program)
+[Printing](https://www.digitalocean.com/community/tutorials/how-to-write-your-first-javascript-program)[3],
+[Equality Comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness) [4]
 
 ## Data Structures and Libraries
 
