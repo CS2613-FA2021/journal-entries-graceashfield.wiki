@@ -66,5 +66,7 @@ References: [Engines](https://www.freecodecamp.org/news/javascript-under-the-hoo
 
 ## Compare and Contrast
 | JavaScript | Java |
----------------------
-| Java is used in a wide range of places, including Android apps, credit card programming and in the creation of desktop applications and web enterprise applications | JavaScript is mainly used to make web pages more interactive |
+| :---: | :---: |
+| JavaScript code is run on a browser only | Java creates applications that run in a virtual machine or browser | 
+| JavaScript is interpreted directly by a browser in the syntax in which the code has been written | Java code is compiled into bytecode and run on Java Virtual Machine (javac ProgramName.java) |
+| JavaScript is a dynamically typed programming language with less rigid syntax around declaring variables. You do not need to specify what type of data you're saving to a variable, variables may also be reassigned to values with different data types | Types must be specified in Java for variables, once you declare a variable as a particular type of data (like a String), it must remain such for its entire lifetime. |
