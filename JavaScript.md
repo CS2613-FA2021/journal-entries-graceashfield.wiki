@@ -59,6 +59,9 @@ References: [Paradigms](https://ageek.dev/js-paradigms) [1], [Async](https://dev
 JavaScript Engines [1]
 > The JavaScript engine executes and compiles JavaScript from high-level code to machine-readable code. Every major browser has developed its own JS engine: Google's Chrome uses V8, Safari uses JavaScriptCore, and Firefox uses SpiderMonkey.
 
+Just In Time Compilation [2]
+> A common way of compiling the code is by performing ahead-of-time compilation; the code is transformed into machine code before the execution of your program during the compilation stage. This approach is used by many programming languages such as C++ (gcc -c), and Java (javac). To transform the code faster and more effectively for dynamic languages such as JavaScript, a new approach was created called Just-in-Time (JIT) compilation. It combines the best from interpretation and compilation. The program is not compiled all at once, it is compiled as it is executed.
+
 References: [Engines](https://www.freecodecamp.org/news/javascript-under-the-hood-v8/)[1]
 
 ## Compare and Contrast
