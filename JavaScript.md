@@ -7,8 +7,10 @@ References: [JavaScript & Node.js](https://www.geeksforgeeks.org/difference-betw
 ## Syntax and Semantics
 
 Variables [1]
-> JavaScript variables can be: `Numbers`, `Strings`, `Objects`, `Arrays`, `Functions`
+> JavaScript variables can be: `Numbers`, `Strings`, `Objects`, `Arrays`, `Functions`, `Boolean`
 > To declare variables, the keywords var, let, and const can be used. var declarations are globally scoped or function scoped while let and const are block-scoped.
+>
+> JavaScript is a dynamically typed programming language with less rigid syntax around declaring variables. With JavaScript, you don't have to specify what type of data you're saving to a variable. You can also reassign variables to values with different data types. [5]
 
 Functions [2]
 > A JavaScript function is a block of code designed to perform a particular task. JavaScript functions are defined with the function keyword. A JavaScript function is executed when "something" invokes it (calls it).
@@ -21,9 +23,7 @@ Equality Comparisons [4]
 >
 >>Triple equals `===` will do the same comparison as double equals, but without type conversion; if the types differ, false is returned.
 >
->>Object.is does no type conversion and no special handling for NaN, -0, and +0 (giving it the same behaviour as === except on those special numeric values).
-
->> JavaScript is a dynamically typed programming language with less rigid syntax around declaring variables. With JavaScript, you don't have to specify what type of data you're saving to a variable. You can also reassign variables to values with different data types. [5]
+>>`Object.is` does no type conversion and no special handling for NaN, -0, and +0 (giving it the same behaviour as === except on those special numeric values).  
 
 References: [Variables](https://www.w3schools.com/whatis/whatis_js.asp)[1], 
 [Functions](https://www.w3schools.com/js/js_function_definition.asp)[2],
