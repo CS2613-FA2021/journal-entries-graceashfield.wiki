@@ -23,10 +23,13 @@ Equality Comparisons [4]
 >
 >>Object.is does no type conversion and no special handling for NaN, -0, and +0 (giving it the same behaviour as === except on those special numeric values).
 
+>> JavaScript is a dynamically typed programming language with less rigid syntax around declaring variables. With JavaScript, you don't have to specify what type of data you're saving to a variable. You can also reassign variables to values with different data types. [5]
+
 References: [Variables](https://www.w3schools.com/whatis/whatis_js.asp)[1], 
 [Functions](https://www.w3schools.com/js/js_function_definition.asp)[2],
 [Printing](https://www.digitalocean.com/community/tutorials/how-to-write-your-first-javascript-program)[3],
-[Equality Comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness) [4]
+[Equality Comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)[4],
+[JavaScript](https://www.codecademy.com/resources/blog/java-vs-javascript/)[5]
 
 ## Data Structures and Libraries
 
@@ -44,7 +47,7 @@ Object-Oriented Programming [1]
 > JavaScript supports programs written as a collection of classes and objects that can be used for communication. 
 
 Functional Programming [1]
-> Functional programming uses reusable and predictable functions, that will always return the same output no matter how many time the function is called, making it less prone to errors.
+> Functional programming uses reusable and predictable functions, that will always return the same output no matter how many times the function is called, making it less prone to errors.
 
 Event-Driven Programming [1]
 > Event-driven programming is a program in which the flow of a program is determined by events - user actions such as mouse clicks and key presses. Users wait for actions/input to continue in the program.
@@ -52,7 +55,7 @@ Event-Driven Programming [1]
 Asynchronous Functions [2]
 > An asynchronous function is declared with the async keyword, and the await keyword is permitted within them. The async and await keywords enable asynchronous programming; when you await something that is async, it's not running on the main thread, meaning other things can occur at the same time.
 
-References: [Paradigms](https://ageek.dev/js-paradigms) [1], [Async](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) [2]
+References: [Paradigms](https://ageek.dev/js-paradigms)[1], [Async](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)[2]
 
 ## Under the Hood
 
@@ -69,4 +72,4 @@ References: [Engines](https://www.freecodecamp.org/news/javascript-under-the-hoo
 | :---: | :---: |
 | JavaScript code is run on a browser only | Java creates applications that run in a virtual machine or browser | 
 | JavaScript is interpreted directly by a browser in the syntax in which the code has been written | Java code is compiled into bytecode and run on Java Virtual Machine (javac ProgramName.java) |
-| JavaScript is a dynamically typed programming language with less rigid syntax around declaring variables. You do not need to specify what type of data you're saving to a variable, variables may also be reassigned to values with different data types | Types must be specified in Java for variables, once you declare a variable as a particular type of data (like a String), it must remain such for its entire lifetime. |
+| JavaScript is a dynamically typed programming language with less rigid syntax around declaring variables. You do not need to specify what type of data you're saving to a variable, variables may also be reassigned to values with different data types | Types must be specified in Java for variables, once you declare a variable as a particular type of data (like a String), it must remain such for its entire lifetime |
