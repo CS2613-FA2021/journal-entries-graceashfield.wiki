@@ -53,15 +53,52 @@ Classes [6]
 >console.log(Rectangle.name);
 >```
 
+Comments [7]
+> Comments are made in JavaScript by adding // before a single line, or /* before and */ after multiple lines.
+> ```js
+> console.log("Grace"); //this is an inline comment
+> /*
+> This is a multi
+> line comment 
+> */
+
 References: [Variables](https://www.w3schools.com/whatis/whatis_js.asp)[1], 
 [Functions](https://www.w3schools.com/js/js_function_definition.asp)[2],
 [Printing](https://www.digitalocean.com/community/tutorials/how-to-write-your-first-javascript-program)[3],
 [Equality Comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)[4],
-[JavaScript](https://www.codecademy.com/resources/blog/java-vs-javascript/)[5], [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)[6]
+[JavaScript](https://www.codecademy.com/resources/blog/java-vs-javascript/)[5], [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)[6], [Comments](https://careerkarma.com/blog/javascript-comments/)[7]
 
 ## Data Structures and Libraries
 
-Data Structures [1]
+Primitive Values [1]
+All types except objects define immutable values, also known as primitive values. The following are some primitive data types:
+
+> Boolean
+>> A logical entity and can have two values: `true` or `false`
+>  
+> Null
+>>The Null type has exactly one value: `null`  
+>
+> Undefined
+>>A variable that has not been assigned a value, has the value undefined   
+>
+> Number (Number and BigInt)
+>>The Number type is a double-precision 64-bit binary format, numbers between -(2^53 − 1) and 2^53 − 1. The number type has three symbolic values: +Infinity, -Infinity, and NaN ("Not a Number").
+>>
+>>The BigInt type is a numeric primitive in JavaScript that can represent integers with arbitrary precision. With BigInts, you can safely store and operate on large integers even beyond the safe integer limit for Numbers. A BigInt is created by appending n to the end of an integer or by calling the constructor.
+>> ```js 
+>>const x = 2n ** 53n;
+>>9007199254740992n
+>>```
+>> BigInts cannot be operated on interchangeably with Numbers. Instead a TypeError will be thrown.
+>
+>String
+>> Used to represent textual data. It is a set of "elements", each element in the String occupies a position in the String. The first element is at index 0, the next at index 1, and so on. The length of a String is the number of elements in it. JavaScript strings are immutable. This means that once a string is created, it is not possible to modify it. It is still possible to create another string based on an operation on the original string. Using substring `String.substr()` or concatenation `String.concat()`
+
+A substring of the original by picking individual letters or using String.substr().
+A concatenation of two strings using the concatenation operator (+) or String.concat().
+
+Data Structures [2]
 > Some JavaScript data structures include: `Array`, `Queues`, `Linked List`, `Trees`, `Graphs`, `Hashtable / map`
 >> Arrays
 >>```js
@@ -70,11 +107,11 @@ Data Structures [1]
 >>```
 
 
-Libraries [2]
+Libraries [3]
 > These various libraries provide pre-written JavaScript code which makes common or complex tasks easy to do. Some benefits of libraries are: `Uniform interface for cross-browser compatible code`, `Higher levels of abstraction`, and `Frameworks`
 
-References: [Data Structures](https://www.educative.io/blog/javascript-data-structures)[1], 
-[Libraries](https://webplatform.github.io/docs/concepts/programming/javascript/libraries/)[2]
+References: [Primitive](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)[1], [Data Structures](https://www.educative.io/blog/javascript-data-structures)[2], 
+[Libraries](https://webplatform.github.io/docs/concepts/programming/javascript/libraries/)[3]
 
 ## Supported Paradigms
 Object-Oriented Programming [1]
@@ -119,7 +156,26 @@ Asynchronous Functions [2]
 >asyncCall();
 >```
 
-References: [Paradigms](https://ageek.dev/js-paradigms)[1], [Async](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)[2]
+HTTP Requests [3]
+> JavaScript can make HTTP requests to a server. You need an instance of an object with the necessary functionality. The XMLHttpRequest object can be used to request data from a web server. Using XMLHttpRequest, you can:
+>* Update a web page without reloading the page
+>* Request data from a server
+>* Receive data from a server
+>* Send data to a server
+>```js
+>var xhttp = new XMLHttpRequest();
+>xhttp.onreadystatechange = function() {
+>    if (this.readyState == 4 && this.status == 200) {
+>       // Typical action to be performed when the document is ready:
+>       document.getElementById("demo").innerHTML = xhttp.responseText;
+>    }
+>};
+>xhttp.open("GET", "filename", true);
+>xhttp.send();
+>```
+
+
+References: [Paradigms](https://ageek.dev/js-paradigms)[1], [Async](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)[2], [HTTP](https://www.w3schools.com/xml/xml_http.asp)[3]
 
 ## Under the Hood
 
