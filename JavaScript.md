@@ -109,9 +109,25 @@ Data Structures [2]
 
 Libraries [3]
 > These various libraries provide pre-written JavaScript code which makes common or complex tasks easy to do. Some benefits of libraries are: `Uniform interface for cross-browser compatible code`, `Higher levels of abstraction`, and `Frameworks`
+> Some libraries include the following:
+>* jQuery: - Tools and Utilities - jQuery is a JavaScript Library that simplifies HTML document traversing, event handling, animating, and Ajax interactions for rapid web development.
+>
+>* EaselJS: Graphics - Straightforward solutions for working with rich graphics and interactivity with HTML5 Canvas.
+>
+>* React.js: UI - An open-source, front-end JavaScript library. Helps design simple views for individual states in your app.
+
+Jest [4]
+> Jest JavaScript is a unit testing software that tests individual components of a software. The purpose of unit testing is to validate that each unit of the software performs as designed. A unit is the smallest testable part of any software. By ensuring your tests have unique global state, Jest can reliably run tests in parallel.
+>```js
+>describe("Adding numbers", () => {
+> test('adding 1 + 2 should return 3', () => {
+>   expect(mathOperations.sum(1, 2)).toBe(3);
+> });
+>})
+>```
 
 References: [Primitive](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)[1], [Data Structures](https://www.educative.io/blog/javascript-data-structures)[2], 
-[Libraries](https://webplatform.github.io/docs/concepts/programming/javascript/libraries/)[3]
+[Libraries](https://webplatform.github.io/docs/concepts/programming/javascript/libraries/)[3], [Jest](https://jestjs.io/)[4]
 
 ## Supported Paradigms
 Object-Oriented Programming [1]
