@@ -1,4 +1,4 @@
-# Welcome to the Grace's Journal Entries wiki!
+# Welcome to Grace's Journal Entries wiki!
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-graceashfield/wiki/Python)
 
