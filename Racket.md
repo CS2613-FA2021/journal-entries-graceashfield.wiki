@@ -1,5 +1,8 @@
 ## Introduction
-> Racket is a dialect of Lisp and a descendant of the Scheme programming language.
+> Racket is a dialect of Lisp and a descendant of the Scheme programming language. Racket’s main tools are racket, the core compiler, interpreter, and run-time system; and DrRacket, the programming environment. This journal is an overview of Racket's syntax & semantics, data structures & libraries, supported paradigms, under the hood, and my view on the language. [1]
+
+References: [Welcome to Racket](https://docs.racket-lang.org/guide/intro.html) [1]
+
 ## Syntax and Semantics
 > Variables
 >> Uses keyword `define`
@@ -95,31 +98,55 @@ Primitive Values [1]
 >
 Data [1]
 > Lists
+>> Racket is a dialect of the language Lisp, whose name originally stood for “LISt Processor.” The built-in list datatype remains a prominent >>feature of the language. The list function takes any number of values and returns a list containing the values.
+>>
 >> Create: empty list list* build-list for/list
+>>
 >> Observe: empty? list? pair? length list-ref member count argmin argmax
+>>
 >> Use: append reverse map andmap ormap foldr in-list
+>>
 >> Modify: filter remove ... sort take drop split-at partition remove-duplicates shuffle
+>>
 >> Match Pattern: (list a b c) (list* a b more) (list top more ...)
 >
 > Vector
+>> A vector is a fixed-length array with constant-time access and update of the vector slots, which are numbered from 0 to one less than the >> number of slots in the vector.
+>>
 >> Create: build-vector vector make-vector list->vector
+>>
 >> Observe: vector? vector-length vector-ref in-vector
+>>
 >> Modify: vector-set! vector-fill! vector-copy! vector-map!
+>>
 >> Match Pattern: (vector x y z) (vector x y calabi–yau ...)
+>>
 > Streams
+>> A stream is a kind of sequence that supports functional iteration via stream-first and stream-rest.
+>>
 >> Create: stream stream* empty-stream
+>>
 >> Observe: stream-empty? stream-first stream-rest in-stream
+>>
 > Immutable Hash
+>> A hash table (or simply hash) maps each of its keys to a single value. Immutable hash tables support effectively constant-time access and update, just like mutable hash tables; the constant on immutable operations are usually larger.
+>>
 >> Create: hash hasheq
+>>
 >> Observe: hash? hash-ref hash-has-key? hash-count in-hash in-hash-keys in-hash-values
+>>
 >> Modify: hash-set hash-update hash-remove
 >
 > Mutable Hash
+>> A hash table (or simply hash) maps each of its keys to a single value.
+>>
 >> Create: make-hash make-hasheq
+>>
 >> Observe: hash? hash-ref hash-has-key? hash-count in-hash in-hash-keys in-hash-values
+>>
 >> Modify: hash-set! hash-ref! hash-update! hash-remove!
 >
-References: [Racket Cheat Sheet](https://docs.racket-lang.org/racket-cheat/index.html) [1], 
+References: [Racket Cheat Sheet](https://docs.racket-lang.org/racket-cheat/index.html) [1] 
 
 ## Supported Paradigms
 > Functional Programming [1]
@@ -170,7 +197,7 @@ References: [Racket Cheat Sheet](https://docs.racket-lang.org/racket-cheat/index
 >> Reflective programming is the ability for a process to examine, introspect, and modify its own structure and behaviour. Racket is a 
 >> dynamic language, that allows facilities for loading, compiling and even constructing new code at run time.
 
-References: [Functional](https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml)[1], [Imperative](http://people.cs.uchicago.edu/~adamshaw/cmsc15100-2017/typed-racket-guide/part-11.html)[2], [Logic](https://docs.racket-lang.org/racklog/)[3], [Meta](https://docs.racket-lang.org/syntax/stxparse-intro.html)[4], [Modular](https://docs.racket-lang.org/guide/module-basics.html)[5], [Object Oriented](https://docs.racket-lang.org/reference/mzlib_class.html)[6], [Reflective](https://docs.racket-lang.org/guide/reflection.html)[7]
+References: [Functional](https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml) [1], [Imperative](http://people.cs.uchicago.edu/~adamshaw/cmsc15100-2017/typed-racket-guide/part-11.html) [2], [Logic](https://docs.racket-lang.org/racklog/) [3], [Meta](https://docs.racket-lang.org/syntax/stxparse-intro.html) [4], [Modular](https://docs.racket-lang.org/guide/module-basics.html) [5], [Object Oriented](https://docs.racket-lang.org/reference/mzlib_class.html) [6], [Reflective](https://docs.racket-lang.org/guide/reflection.html) [7]
 
 ## Under the Hood
 > Pass By Value [1]
@@ -183,7 +210,15 @@ References: [Functional](https://bootstrapworld.org/blog/software/FunctionalLang
 >> The `BC` implementation was the default implementation up until version 7.9. The “BC” label stands for “before Chez” or “bytecode.” 
 >> Compiled Racket BC code in a ".zo" file normally contains platform-independent bytecode that is further compiled to machine code “just in >> time” as the code is loaded.
 
-References: [Racket](https://github-wiki-see.page/m/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-%3A-Supporting-Paradigms)[1], [Implementations](https://docs.racket-lang.org/reference/implementations.html#%28tech._bc%29)[2]
+References: [Racket](https://github-wiki-see.page/m/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-%3A-Supporting-Paradigms) [1], [Implementations](https://docs.racket-lang.org/reference/implementations.html#%28tech._bc%29) [2]
 
 
 ## Pros and Cons
+
+|Pros|Cons|
+|:---:|:---:|
+|Learning a new language that was unlike any previous languages I have learned, this made me focus more on the planning as opposed to jumping straight into coding|Was very different from any language I have learned before which made it feel like I was new to coding as I could not really draw from prior knowledge|
+|Good documentation|Not many useful examples on the web|
+
+Overall I found this language very challenging to learn, if this was the first language I was taught, I would probably have dropped out of school. This was unlike any language I have seen and it made me feel like I was new to coding again. Although there was good documentation for this language, I am more of a person who learns by examples, and there were not many useful examples that I could find. I am glad I can say I learned Racket and I would be interested to do more with Racket if I took a class where it was taught by someone else, not self-taught!
+
