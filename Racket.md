@@ -167,7 +167,7 @@ References: [Racket Cheat Sheet](https://docs.racket-lang.org/racket-cheat/index
 >
 > Modular Programming [5]
 >> A type of software design technique that emphasizes separating functionalities of a program into independent, interchangeable modules 
->> that contains all the necessary functions or methods. In Racket, you are allowed to "import" other modules by using the required keyword.
+>> that contain all the necessary functions or methods. In Racket, you are allowed to "import" other modules by using the require keyword.
 >>```racket
 >>(module module-name expander
 >>   other-expressions
