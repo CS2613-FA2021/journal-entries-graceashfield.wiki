@@ -176,7 +176,8 @@ References: [Racket Cheat Sheet](https://docs.racket-lang.org/racket-cheat/index
 >>```
 > 
 > Object-Oriented Programming [6]
->> A type of programming model that organizes software design around data, or objects, rather than functions and logic. Racket supports the >> ability to create classes, with a collection of fields, methods, values and expressions and so on. Initialization of the variables are 
+>> A type of programming model that organizes software design around data, or objects, rather than functions and logic. Racket supports the 
+>> ability to create classes, with a collection of fields, methods, values and expressions and so on. Initialization of the variables are 
 >> bound to the initialization arguments.  
 >>```racket
 >> (class object%
