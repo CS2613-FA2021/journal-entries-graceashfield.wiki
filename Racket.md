@@ -210,8 +210,14 @@ References: [Functional](https://bootstrapworld.org/blog/software/FunctionalLang
 >>
 >> The `BC` implementation was the default implementation up until version 7.9. The “BC” label stands for “before Chez” or “bytecode.” 
 >> Compiled Racket BC code in a ".zo" file normally contains platform-independent bytecode that is further compiled to machine code “just in >> time” as the code is loaded.
+>>
+> Memory [3]
+>> Racket uses both malloc and allocation functions provided by a garbage collector. Foreign-function and embedding/extension C code may use >> either allocation method, keeping in mind that pointers to garbage-collectable blocks in malloced memory are invisible (i.e., such 
+>> pointers will not prevent the block from being garbage-collected).
 
-References: [Racket](https://github-wiki-see.page/m/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-%3A-Supporting-Paradigms) [1], [Implementations](https://docs.racket-lang.org/reference/implementations.html#%28tech._bc%29) [2]
+
+
+References: [Racket](https://github-wiki-see.page/m/CS2613-FA2021/journal-entries-Elliot-Chin/wiki/Racket-%3A-Supporting-Paradigms) [1], [Implementations](https://docs.racket-lang.org/reference/implementations.html#%28tech._bc%29) [2], [Memory](https://docs.racket-lang.org/inside/im_memoryalloc.html) [3]
 
 
 ## Pros and Cons
