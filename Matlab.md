@@ -62,11 +62,13 @@ References: [Structures](https://www.mathworks.com/help/matlab/structures.html) 
 
 ## Supported Paradigms
 > Matlab is a multi-paradigm programming language. Matlab allows the programmer to use the following major programming paradigms in their 
-> codes:
+> codes: [1]
 > * Functional programming
 > * Imperative programming
 > * Procedural programming
 > * Object-oriented programming (OOP)
+
+References: [Intro to Matlab](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) [1]
 
 ## Under the Hood
 > MATLAB is an interpreted language.
