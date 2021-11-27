@@ -4,8 +4,61 @@ The name Matlab stands for MATrix LABoratory. Matlab is a programming platform d
 References: [Matlab Mathworks](https://www.mathworks.com/discovery/what-is-matlab.html) [1]
 
 ## Syntax and Semantics
+> Comments [1]
+>> The percent symbol (%) is used for indicating a comment line. Comments can also be written as a block of comments using the block comment operators % { and % }.
+>>```matlab
+>>x = 9	     % assign the value 9 to x
+>>%{ 
+>> this is a 
+>> block comment 
+>>}%
+>>```
+
+> Variable Naming [1]
+>> Valid variable names start with a letter, followed by letters, digits, or underscores. Matlab is case sensitive, so A and a are not the 
+>> same variable
+>>```matlab
+>>x6
+>>lastValue
+>>n_factorial
+>>```
+
+> Operators [1]
+>> Matlab supports commonly used operators and special characters, below are some of the supported.
+>> | Operator | Purpose |
+>> | :--: | :--:|
+>> |+| Plus; addition operator |
+>> |-| Minus; subtraction operator |
+>> |*| Scalar and matrix multiplication operator |
+>> |.*| Array multiplication operator |
+>> |^| Scalar and matrix exponentiation operator |
+>> |.^| Array exponentiation operator |
+>> |( )| Parentheses; encloses function arguments and array indices; overrides precedence |
+>> |[ ]|Brackets; enclosures array elements |
+
+> Special Variables & Constants [1]
+>> Matlab supports special variables and constants, below are some of the supported.
+>> | Name | Meaning |
+>> | :--: | :--:|
+>> |ans| Most recent answer |
+>> |Inf| Infinity |
+>> |pi| The number π |
+
+References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm) [1], []() [],
 
 ## Data Structures and Libraries
+> Data Structures [1]
+>> A structure array is a data type that groups related data using data containers called fields. Each field can contain any type of data. Access data in a structure using dot notation of the form structName.fieldName
+
+> Libraries [2]
+>> A block library is a collection of blocks that you can use, built-in libraries can be accessed from the Simulink Library Browser. However, these libraries cannot be modified. To enable others to create custom blocks, you can create your own block library and add it to the Library Browser. Creating your own libraries is a useful componentization technique for:
+>> * Providing frequently used, and seldom changed, modelling utilities
+>> * Reusing components in a model or in multiple models
+
+>> Libraries vs. Toolbox
+>> A toolbox is typically a collection of Matlab functions, and a library a collection of Simulink blocks. Many Matlab toolboxes also offer Simulink libraries as well.
+
+References: [Structures](https://www.mathworks.com/help/matlab/structures.html) [1], [Libraries](https://www.mathworks.com/help/simulink/libraries.html) [2]
 
 ## Supported Paradigms
 
