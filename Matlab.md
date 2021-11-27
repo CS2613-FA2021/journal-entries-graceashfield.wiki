@@ -55,11 +55,22 @@ References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.h
 >> * Providing frequently used, and seldom changed, modelling utilities
 >> * Reusing components in a model or in multiple models
 
->> Libraries vs. Toolbox
+>> Libraries vs. Toolbox   
 >> A toolbox is typically a collection of Matlab functions, and a library a collection of Simulink blocks. Many Matlab toolboxes also offer Simulink libraries as well.
 
 References: [Structures](https://www.mathworks.com/help/matlab/structures.html) [1], [Libraries](https://www.mathworks.com/help/simulink/libraries.html) [2]
 
 ## Supported Paradigms
+> Matlab is a multi-paradigm programming language. Matlab allows the programmer to use the following major programming paradigms in their 
+> codes:
+> * Functional programming
+> * Imperative programming
+> * Procedural programming
+> * Object-oriented programming (OOP)
 
 ## Under the Hood
+> MATLAB is an interpreted language.
+>> A programming-language implementation is a system for executing computer programs. There are two general approaches to programming language >> implementation:
+>> * Interpretation: An interpreter takes as input a program in some language, and performs the actions written in that language on some 
+>> machine.
+>> * Compilation: A compiler takes as input a program in some language, and translates that program into some other language, which may serve >> as input to another interpreter or another compiler.
