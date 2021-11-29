@@ -63,12 +63,52 @@ References: [Structures](https://www.mathworks.com/help/matlab/structures.html) 
 ## Supported Paradigms
 > Matlab is a multi-paradigm programming language. Matlab allows the programmer to use the following major programming paradigms in their 
 > codes: [1]
-> * Functional programming
-> * Imperative programming
-> * Procedural programming
-> * Object-oriented programming (OOP)
+>  
+> Functional Programming [2]
+>> Matlab supports functional programming, this enables users to work more easily with functions for concise and powerful code.
+A few highlights of this way of working:
+>>```matlab
+>>min_and_max = @(x) [min(x), max(x)];
+>>min_and_max([3 4 1 6 2])
+>>%ans = 1     6
+>>```
+>
+> Imperative Programming [3]
+>> Matlab supports imperative programming, this is a programming paradigm that uses statements that change a program's state.
+>>```matlab
+>> y = sin(x)
+>>```
+>
+> Procedural Programming [4]
+>> Matlab procedural programming allows users to represent data as individual variables or fields of a structure. Users can implement 
+>> operations as functions that take the variables as arguments. Programs usually call a sequence of functions, each one of which is passed >> data, and then returns modified data. Each function performs an operation or many operations on the data.
+>>```matlab
+>>function setPrice(obj, newPr)
+>> obj.price = newPr;
+>> display(obj)
+>>end
+>>```
+>
+> Object-Oriented Programming (OOP)
+>> Object-oriented programming allows users to group the solver’s configuration parameters (properties) with its functions (methods) into a >> single definition, or class. Everything a user will need to properly execute this solver is defined in this class. An object is an 
+>> instance of a class. 
+>>```matlab
+>>classdef BasicClass
+>>   properties
+>>      Value {mustBeNumeric}
+>>   end
+>>   methods
+>>      function r = roundOff(obj)
+>>         r = round([obj.Value],2);
+>>      end
+>>      function r = multiplyBy(obj,n)
+>>         r = [obj.Value] * n;
+>>      end
+>>   end
+>>end
+>>```
 
-References: [Intro to Matlab](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) [1]
+References: [Intro to Matlab](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) [1], [Functional](https://www.mathworks.com/matlabcentral/fileexchange/39735-functional-programming-constructs?s_tid=srchtitle) [2], [Imperative](https://ptolemy.berkeley.edu/eecs20/week3/declarative.html) [3], [OO & Procedural](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html) [4]
 
 ## Under the Hood
 > MATLAB is an interpreted language.
