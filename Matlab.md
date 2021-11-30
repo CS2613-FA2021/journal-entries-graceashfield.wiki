@@ -81,7 +81,8 @@ A few highlights of this way of working:
 >
 > Procedural Programming [4]
 >> Matlab procedural programming allows users to represent data as individual variables or fields of a structure. Users can implement 
->> operations as functions that take the variables as arguments. Programs usually call a sequence of functions, each one of which is passed >> data, and then returns modified data. Each function performs an operation or many operations on the data.
+>> operations as functions that take the variables as arguments. Programs usually call a sequence of functions, each one of which is passed 
+>> data, and then returns modified data. Each function performs an operation or many operations on the data.
 >>```matlab
 >>function setPrice(obj, newPr)
 >> obj.price = newPr;
@@ -90,7 +91,8 @@ A few highlights of this way of working:
 >>```
 >
 > Object-Oriented Programming (OOP)
->> Object-oriented programming allows users to group the solver’s configuration parameters (properties) with its functions (methods) into a >> single definition, or class. Everything a user will need to properly execute this solver is defined in this class. An object is an 
+>> Object-oriented programming allows users to group the solver’s configuration parameters (properties) with its functions (methods) into a 
+>> single definition, or class. Everything a user will need to properly execute this solver is defined in this class. An object is an 
 >> instance of a class. 
 >>```matlab
 >>classdef BasicClass
