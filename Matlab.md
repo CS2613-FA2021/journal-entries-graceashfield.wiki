@@ -86,7 +86,7 @@ A few highlights of this way of working:
 >>```matlab
 >>function setPrice(obj, newPr)
 >> obj.price = newPr;
->>d isplay(obj)
+>> display(obj)
 >>end
 >>```
 >
