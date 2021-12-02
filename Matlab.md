@@ -44,7 +44,17 @@ References: [Matlab Mathworks](https://www.mathworks.com/discovery/what-is-matla
 >> |Inf| Infinity |
 >> |pi| The number π |
 
-References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm) [1], []() [],
+> Plotting [2]
+>>  The plot function in Matlab is used to create a graphical representation of some data. It is often very easy to "see" a trend in data when plotted, and very difficult when just looking at the raw numbers.
+>> * plot(X,Y) creates a 2-D line plot of the data in Y versus the corresponding values in X.
+>> ```matlab
+>> x = 0:pi/100:2*pi;
+>> y = sin(x);
+>> plot(x,y)
+>>```
+![Plot](https://www.mathworks.com/help/matlab/ref/plot.html)
+
+References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm) [1], [Plotting](https://www.mathworks.com/help/matlab/ref/plot.html#btzpm1x) [2],
 
 ## Data Structures and Libraries
 > Data Structures [1]
