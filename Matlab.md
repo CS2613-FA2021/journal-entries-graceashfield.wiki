@@ -52,7 +52,7 @@ References: [Matlab Mathworks](https://www.mathworks.com/discovery/what-is-matla
 >> y = sin(x);
 >> plot(x,y)
 >>```
-![Plot](https://www.mathworks.com/help/matlab/ref/plot.html)
+![Plot]()
 
 References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm) [1], [Plotting](https://www.mathworks.com/help/matlab/ref/plot.html#btzpm1x) [2],
 
