@@ -94,7 +94,38 @@ References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.h
 
 ## Data Structures and Libraries
 > Data Structures [1]
->> A structure array is a data type that groups related data using data containers called fields. Each field can contain any type of data. Access data in a structure using dot notation of the form structName.fieldName
+>> Matlab supports a variety of data structures and types, below are some of the relevant types for this assignment:
+>
+>> Numeric Types
+>
+>>> Floating-Point Numbers: represente in either double-precision or single-precision format. The default is double precision.
+>>>
+>>> Single Precision Math: This example shows how to perform arithmetic and linear algebra with single precision data.
+>>>
+>>> Integers: Matlab supports 1-, 2-, 4-, and 8-byte storage for integer data. 
+>>>
+>>> | Creating numeric vairables| |
+>>> | :--: | :--: |
+>>> | double | Double-precision arrays |
+>>> |single | Single-precision arrays |
+>>> |int8 | 8-bit signed integer arrays |
+>>> |int16 | 16-bit signed integer arrays |
+>>> |int32 | 32-bit signed integer arrays |
+>>> |int64 | 64-bit signed integer arrays |
+>>> |uint8 | 8-bit unsigned integer arrays |
+>>> |uint16 | 16-bit unsigned integer arrays |
+>>> |uint32 | 32-bit unsigned integer arrays |
+>>> |uint64 | 64-bit unsigned integer arrays |
+>
+>> Characters and Strings
+>>> Character arrays and string arrays provide storage for text data in Matlab. A character array is a sequence of characters. A typical use >>> is to store short pieces of text as character vectors, such as c = 'Hello Grace'. A string array is a container for pieces of text. String >>> arrays provide a set of functions for working with text as data. Users can create strings using double quotes, such as str = "Greetings >>> friend". To convert data to string arrays, use the string function.
+>>
+>> Structures
+>>> A structure array is a data type that groups related data using data containers called fields. Each field can contain any type of data. >>> Access data in a structure using dot notation of the form structName.fieldName
+>>
+>> Tables
+>>> Arrays in tabular form whose named columns can have different types table is a data type suitable for column-oriented or tabular data that >>> is often stored as columns in a text file or in a spreadsheet. Tables consist of rows and column-oriented variables. Each variable in a 
+>>> table can have a different data type and a different size with the one restriction that each variable must have the same number of rows
 
 > Libraries [2]
 >> A block library is a collection of blocks that you can use, built-in libraries can be accessed from the Simulink Library Browser. However, these libraries cannot be modified. To enable others to create custom blocks, you can create your own block library and add it to the Library Browser. Creating your own libraries is a useful componentization technique for:
@@ -104,7 +135,7 @@ References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.h
 >> Libraries vs. Toolbox   
 >> A toolbox is typically a collection of Matlab functions, and a library a collection of Simulink blocks. Many Matlab toolboxes also offer Simulink libraries as well.
 
-References: [Structures](https://www.mathworks.com/help/matlab/structures.html) [1], [Libraries](https://www.mathworks.com/help/simulink/libraries.html) [2]
+References: [Data-Types](https://www.mathworks.com/help/matlab/data-types.html) [1], [Libraries](https://www.mathworks.com/help/simulink/libraries.html) [2]
 
 ## Supported Paradigms
 > Matlab is a multi-paradigm programming language. Matlab allows the programmer to use the following major programming paradigms in their 
