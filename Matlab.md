@@ -44,7 +44,43 @@ References: [Matlab Mathworks](https://www.mathworks.com/discovery/what-is-matla
 >> |Inf| Infinity |
 >> |pi| The number π |
 
-> Plotting [2]
+> Functions [2]
+>> In Matlab functions are composed of the keyword "function", statements within the function, and then the keyword "end" to end the function.
+>> Function declarations are located at the bottom of a script file, or in a separate function file which contains only function definitions. 
+>>```matlab
+>> function ave = average(x)
+>>    ave = sum(x(:))/numel(x); 
+>> end
+>> z = 1:99;
+>> ave = average(z)
+>> %ave = 50
+>>```
+
+> Loops [3]
+>> With loop control statements, you can repeatedly execute a block of code, each loop requires the end keyword. There are two types of loops:
+>> * for statements 
+>> loop a specific number of times, and keep track of each iteration with an incrementing index variable.
+>>```matlab
+>> % preallocate a 10-element vector, and calculate five values
+>> x = ones(1,10);
+>> for n = 2:6
+>>     x(n) = 2 * x(n - 1);
+>> end
+>>```
+>>
+>> * while statements 
+>> loop as long as a condition remains true.
+>> ```matlab
+>> % find the first integer n for which factorial(n) is a 100-digit number
+>> n = 1;
+>> nFactorial = 1;
+>> while nFactorial < 1e100
+>>    n = n + 1;
+>>    nFactorial = nFactorial * n;
+>> end
+>>```
+
+> Plotting [4]
 >>  The plot function in Matlab is used to create a graphical representation of some data. It is often very easy to "see" a trend in data when plotted, and very difficult when just looking at the raw numbers.
 >> * plot(X,Y) creates a 2-D line plot of the data in Y versus the corresponding values in X.
 >> ```matlab
@@ -54,7 +90,7 @@ References: [Matlab Mathworks](https://www.mathworks.com/discovery/what-is-matla
 >>```
 >> <img src="https://user-images.githubusercontent.com/73957809/144478467-e8cd90a5-94e4-4dce-b922-09ecc099a624.png" width="300">
 
-References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm) [1], [Plotting](https://www.mathworks.com/help/matlab/ref/plot.html#btzpm1x) [2],
+References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm) [1], [Functions](https://www.mathworks.com/help/matlab/ref/function.html) [2], [Loops](https://www.mathworks.com/help/matlab/matlab_prog/loop-control-statements.html) [3], [Plotting](https://www.mathworks.com/help/matlab/ref/plot.html#btzpm1x) [4]
 
 ## Data Structures and Libraries
 > Data Structures [1]
@@ -123,8 +159,18 @@ A few highlights of this way of working:
 References: [Intro to Matlab](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) [1], [Functional](https://www.mathworks.com/matlabcentral/fileexchange/39735-functional-programming-constructs?s_tid=srchtitle) [2], [Imperative](https://ptolemy.berkeley.edu/eecs20/week3/declarative.html) [3], [OO & Procedural](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html) [4]
 
 ## Under the Hood
-> MATLAB is an interpreted language.
+> Matlab interpreted language
 >> A programming-language implementation is a system for executing computer programs. There are two general approaches to programming language >> implementation:
 >> * Interpretation: An interpreter takes as input a program in some language, and performs the actions written in that language on some 
 >> machine.
 >> * Compilation: A compiler takes as input a program in some language, and translates that program into some other language, which may serve >> as input to another interpreter or another compiler.
+>
+> Matlab development environment
+>> Matlab has a downloadable desktop platform that helps users run commands, manage files, and view results. This environment consists of 
+>> features such as a command window, file tree, address bar, script editor, and a workspace window. All of these tools together make for a 
+>> powerful development environment.
+
+## Grace's Hot Take on Matlab
+> Entering my first year of engineering, I made the mistake to declare software right off the bat, so I never had the chance to learn Matlab until now. I am very grateful this course teaches Matlab as I have been putting off another course that requires Matlab knowledge. I found Matlab to be pretty user-friendly and simple for the tasks we were required to do for this assignment, however, I did find it confusing as there are many 'Toolbox' functions that are not known to beginner users such as me. Matlab was very well documented with tons of great examples which are very helpful to beginner users, the only downfall to Matlab is its cost, and I am going to be honest I am not sure why it is so expensive. One more thing I did not like about Matlab is that I kept minimizing the graphing popup and then I thought I broke Matlab because a graph wouldn't pop up when I ran it.
+> 
+> I do think Matlab would be a great introduction to coding because it's so simple, but it does not provide a great segway into other languages such as Java, this is because its not similar to other languages. 
