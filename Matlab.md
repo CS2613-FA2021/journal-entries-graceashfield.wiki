@@ -122,6 +122,14 @@ References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.h
 >>
 >> Structures
 >>> A structure array is a data type that groups related data using data containers called fields. Each field can contain any type of data. >>> Access data in a structure using dot notation of the form structName.fieldName
+>>> ```matlab
+>>> % When you have data to put into a new structure, create the structure using dot notation to name its fields one at a time:
+>>> s.a = 1;
+>>> s.b = {'A','B','C'}
+>>> %s = struct with fields:
+>>> %   a: 1
+>>> %    b: {'A'  'B'  'C'}
+>>>```
 >>
 >> Tables
 >>> Arrays in tabular form whose named columns can have different types table is a data type suitable for column-oriented or tabular data that >>> is often stored as columns in a text file or in a spreadsheet. Tables consist of rows and column-oriented variables. Each variable in a 
