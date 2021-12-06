@@ -118,10 +118,10 @@ References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.h
 >>> |uint64 | 64-bit unsigned integer arrays |
 >
 >> Characters and Strings
->>> Character arrays and string arrays provide storage for text data in Matlab. A character array is a sequence of characters. A typical use >>> is to store short pieces of text as character vectors, such as c = 'Hello Grace'. A string array is a container for pieces of text. String >>> arrays provide a set of functions for working with text as data. Users can create strings using double quotes, such as str = "Greetings >>> friend". To convert data to string arrays, use the string function.
+>>> Character arrays and string arrays provide storage for text data in Matlab. A character array is a sequence of characters. A typical use  is to store short pieces of text as character vectors, such as c = 'Hello Grace'. A string array is a container for pieces of text. String arrays provide a set of functions for working with text as data. Users can create strings using double quotes, such as str = "Greetings friend". To convert data to string arrays, use the string function.
 >>
 >> Structures
->>> A structure array is a data type that groups related data using data containers called fields. Each field can contain any type of data. >>> Access data in a structure using dot notation of the form structName.fieldName
+>>> A structure array is a data type that groups related data using data containers called fields. Each field can contain any type of data. Access data in a structure using dot notation of the form structName.fieldName
 >>> ```matlab
 >>> % When you have data to put into a new structure, create the structure using dot notation to name its fields one at a time:
 >>> s.a = 1;
@@ -132,8 +132,7 @@ References: [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.h
 >>>```
 >>
 >> Tables
->>> Arrays in tabular form whose named columns can have different types table is a data type suitable for column-oriented or tabular data that >>> is often stored as columns in a text file or in a spreadsheet. Tables consist of rows and column-oriented variables. Each variable in a 
->>> table can have a different data type and a different size with the one restriction that each variable must have the same number of rows
+>>> Arrays in tabular form whose named columns can have different types table is a data type suitable for column-oriented or tabular data that is often stored as columns in a text file or in a spreadsheet. Tables consist of rows and column-oriented variables. Each variable in a table can have a different data type and a different size with the one restriction that each variable must have the same number of rows
 
 > Libraries [2]
 >> A block library is a collection of blocks that you can use, built-in libraries can be accessed from the Simulink Library Browser. However, these libraries cannot be modified. To enable others to create custom blocks, you can create your own block library and add it to the Library Browser. Creating your own libraries is a useful componentization technique for:
@@ -199,15 +198,12 @@ References: [Intro to Matlab](https://www.cdslab.org/matlab/notes/preliminary-fo
 
 ## Under the Hood
 > Matlab interpreted language
->> A programming-language implementation is a system for executing computer programs. There are two general approaches to programming language >> implementation:
->> * Interpretation: An interpreter takes as input a program in some language, and performs the actions written in that language on some 
->> machine.
->> * Compilation: A compiler takes as input a program in some language, and translates that program into some other language, which may serve >> as input to another interpreter or another compiler.
+>> A programming-language implementation is a system for executing computer programs. There are two general approaches to programming language implementation:
+>> * Interpretation: An interpreter takes as input a program in some language, and performs the actions written in that language on some machine.
+>> * Compilation: A compiler takes as input a program in some language, and translates that program into some other language, which may serve as input to another interpreter or another compiler.
 >
 > Matlab development environment
->> Matlab has a downloadable desktop platform that helps users run commands, manage files, and view results. This environment consists of 
->> features such as a command window, file tree, address bar, script editor, and a workspace window. All of these tools together make for a 
->> powerful development environment.
+>> Matlab has a downloadable desktop platform that helps users run commands, manage files, and view results. This environment consists of features such as a command window, file tree, address bar, script editor, and a workspace window. All of these tools together make for a powerful development environment.
 
 ## Grace's Hot Take on Matlab
 > Entering my first year of engineering, I made the mistake to declare software right off the bat, so I never had the chance to learn Matlab until now. I am very grateful this course teaches Matlab as I have been putting off another course that requires Matlab knowledge. I found Matlab to be pretty user-friendly and simple for the tasks we were required to do for this assignment, however, I did find it confusing as there are many 'Toolbox' functions that are not known to beginner users such as me. Matlab was very well documented with tons of great examples which are very helpful to beginner users, the only downfall to Matlab is its cost, and I am going to be honest I am not sure why it is so expensive. One more thing I did not like about Matlab is that I kept minimizing the graphing popup and then I thought I broke Matlab because a graph wouldn't pop up when I ran it.
